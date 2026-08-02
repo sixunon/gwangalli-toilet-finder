@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+:root { --ink:#10343a; --sea:#08777b; --deep:#075d63; --foam:#f4f0e8; --coral:#ff6c4d; --line:#d9d3c8; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--foam); color:var(--ink); font-family:"Noto Sans KR",sans-serif; }
+.app-shell { min-height:100vh; max-width:820px; margin:0 auto; background:#fffdf8; box-shadow:0 0 40px #082e3420; }
+.hero { position:relative; overflow:hidden; padding:58px 42px 46px; color:#fffdf8; background:var(--deep); }
+.hero::after { content:""; position:absolute; z-index:0; width:380px; height:380px; right:-150px; top:-150px; border:1px solid #b3dad260; border-radius:50%; box-shadow:0 0 0 46px #b3dad212,0 0 0 92px #b3dad20e; }
+.hero > * { position:relative; z-index:1; }
+.eyebrow,.small-label { margin:0; font:12px "DM Mono",monospace; letter-spacing:.08em; }
+.eyebrow { color:#bce3dc; }
+h1 { margin:14px 0 12px; font-size:clamp(34px,7vw,55px); line-height:1.15; letter-spacing:-.07em; }
+h1 em { color:#ffd36f; font-family:"Playfair Display",serif; letter-spacing:-.05em; }
+.subtitle { margin:0 0 25px; color:#d4ebe5; font-size:15px; }
+.locate-button { border:0; border-radius:4px; padding:15px 20px; color:#fff; background:var(--coral); box-shadow:4px 4px 0 #063e43; font:700 16px "Noto Sans KR",sans-serif; cursor:pointer; transition:transform .15s,box-shadow .15s; }
+.locate-button:hover { transform:translate(2px,2px); box-shadow:2px 2px 0 #063e43; }.locate-button:disabled { opacity:.7; cursor:wait; }
+.pin { margin-right:7px; font-size:22px; vertical-align:-2px; }.status { min-height:20px; margin:18px 0 0; color:#bce3dc; font-size:13px; }
+.results { padding:34px 28px 48px; }.section-heading { display:flex; align-items:center; justify-content:space-between; padding:0 14px 20px; border-bottom:2px solid var(--ink); }
+.small-label { color:var(--sea); }.section-heading h2 { margin:6px 0 0; font-size:25px; letter-spacing:-.06em; }.count-badge { padding:7px 10px; border:1px solid var(--ink); font:11px "DM Mono",monospace; }
+.toilet-list { display:grid; }.toilet-card { display:grid; grid-template-columns:35px 1fr auto; gap:13px; align-items:center; padding:22px 14px; border-bottom:1px solid var(--line); animation:rise .35s ease both; }.toilet-card:hover { background:#f7f4ec; }
+.number { color:var(--coral); font:13px "DM Mono",monospace; }.toilet-info h3 { margin:0 0 5px; font-size:17px; letter-spacing:-.04em; }.address { margin:0; color:#687b7b; font-size:12px; }.tags { display:flex; flex-wrap:wrap; gap:5px; margin-top:9px; }.tag { border-radius:99px; padding:3px 7px; background:#dff1ed; color:#12686b; font-size:10px; font-weight:700; }.tag.muted { background:#eee9df; color:#767068; }.card-side { text-align:right; }.distance { display:block; color:var(--coral); font:700 15px "DM Mono",monospace; }.directions { display:block; margin-top:10px; color:var(--ink); font-size:12px; font-weight:800; text-decoration:none; }.directions span { color:var(--coral); font-size:16px; }.empty { padding:40px 12px; color:#647b79; text-align:center; }.notice { margin:0 0 16px; padding:12px 14px; border-left:3px solid #e8a224; background:#fff4d9; color:#74591c; font-size:12px; }
+@keyframes rise { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:none } }
+@media (max-width:520px) { .hero{padding:46px 26px 37px}.results{padding:28px 14px 36px}.section-heading{padding:0 7px 17px}.toilet-card{grid-template-columns:24px 1fr;gap:8px;padding:19px 7px}.card-side{grid-column:2;display:flex;align-items:center;gap:15px;text-align:left}.directions{margin:0}.address{line-height:1.45} }

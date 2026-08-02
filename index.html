@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#075d63" />
+    <title>화장실 어디? | 광안리</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">GWANGALLI BEACH · BUSAN</p>
+        <h1>가장 가까운<br /><em>화장실</em>을 찾을게요.</h1>
+        <p class="subtitle">현재 위치에서 가까운 공중화장실을 빠르게 안내합니다.</p>
+        <button id="locateButton" class="locate-button">
+          <span class="pin">⌖</span> 내 위치로 찾기
+        </button>
+        <p id="locationStatus" class="status" aria-live="polite">위치 권한을 허용해 주세요</p>
+      </header>
+
+      <section class="results" aria-labelledby="resultsTitle">
+        <div class="section-heading">
+          <div>
+            <p class="small-label">NEARBY RESTROOMS</p>
+            <h2 id="resultsTitle">광안리 화장실</h2>
+          </div>
+          <span id="countBadge" class="count-badge">불러오는 중</span>
+        </div>
+        <div id="toiletList" class="toilet-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <template id="toiletTemplate">
+      <article class="toilet-card">
+        <div class="number"></div>
+        <div class="toilet-info">
+          <h3></h3>
+          <p class="address"></p>
+          <div class="tags"></div>
+        </div>
+        <div class="card-side">
+          <strong class="distance"></strong>
+          <a class="directions" target="_blank" rel="noopener">길찾기 <span>→</span></a>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
